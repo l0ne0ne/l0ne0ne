@@ -32,3 +32,7 @@ I built the online booking site for Hero Laser Tag, where players can choose a t
 - <img src="https://skillicons.dev/icons?i=py&amp;theme=dark" width="24" height="24" alt=""> **Data science & machine learning** — I’m learning Python for data analysis and experimenting with machine learning.
 - ⚙️ **DevOps** — I’m interested in self-hosting, deployment, and automation.
 - <img src="assets/icons/espressif.svg" width="24" height="24" alt=""> **ESP32** — I build apps and modules for ESP32 boards.
+
+## GitHub contributions
+
+![3D GitHub contribution graph for @l0ne0ne](profile-3d-contrib/profile-night-green.svg)
