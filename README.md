@@ -19,9 +19,8 @@ I built the online booking site for Hero Laser Tag, where players can choose a t
 ### Applications & data
 
 <div>
-<img src="https://skillicons.dev/icons?i=react,nextjs&amp;theme=dark" height="44" alt="React and Next.js">
+<img src="https://skillicons.dev/icons?i=react,nextjs,postgres,prisma&amp;theme=dark" height="44" alt="React and Next.js and PostgreSQL and Prisma ORM">
 <img src="assets/icons/hono.svg" width="44" height="44" alt="Hono">
-<img src="https://skillicons.dev/icons?i=postgres,prisma&amp;theme=dark" height="44" alt="PostgreSQL and Prisma ORM">
 </div>
 
 ### Infrastructure & version control
