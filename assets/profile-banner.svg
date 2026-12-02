@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="280" viewBox="0 0 896 280" role="img" aria-labelledby="title">
+  <title id="title">From browser to board</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1b3440"/>
+    </pattern>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101d2a"/>
+      <stop offset="1" stop-color="#0b1620"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop stop-color="#000"/>
+      <stop offset=".42" stop-color="#000"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="fade-grid">
+      <rect width="896" height="280" fill="url(#fade)"/>
+    </mask>
+  </defs>
+  <rect x="1" y="1" width="894" height="278" rx="18" fill="url(#background)" stroke="#294353" stroke-width="2"/>
+  <rect x="2" y="2" width="892" height="276" rx="17" fill="url(#grid)" mask="url(#fade-grid)"/>
+
+  <g transform="translate(43 0)" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="-2">
+    <text x="0" y="120" fill="#eef6fb">From browser</text>
+    <text x="0" y="185" fill="#74e9cc">to board.</text>
+  </g>
+
+  <g stroke="#4c7585" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M474 139H500L518 121H548M652 121H676L701 146H734M794 146H823L842 165H870"/>
+    <path d="M518 121V80L547 51H686L707 72H758M676 121V182L647 211H533M823 146V104L848 79H870"/>
+  </g>
+  <g fill="#0e1a25" stroke="#74e9cc" stroke-width="2">
+    <circle cx="473" cy="139" r="4"/>
+    <circle cx="533" cy="211" r="4"/>
+    <circle cx="758" cy="72" r="4"/>
+    <circle cx="870" cy="79" r="4"/>
+    <circle cx="870" cy="165" r="4"/>
+  </g>
+  <g stroke="#74e9cc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="548" y="87" width="104" height="69" rx="8" fill="#132832"/>
+    <path d="M548 105H652M577 119L569 130L577 140M623 119L631 130L623 140M604 118L596 141" fill="none"/>
+    <path d="M559 96H560M567 96H568M575 96H576" fill="none"/>
+    <rect x="734" y="116" width="60" height="60" rx="8" fill="#132832"/>
+    <rect x="748" y="130" width="32" height="32" rx="4" fill="#0e1a25"/>
+    <path d="M749 107V116M764 107V116M779 107V116M749 176V185M764 176V185M779 176V185M725 131H734M725 161H734M794 131H803M794 161H803" fill="none"/>
+  </g>
+</svg>

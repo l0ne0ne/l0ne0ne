@@ -1,42 +1,23 @@
-<div align="center">
+![From browser to board](assets/profile-banner.svg)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:6e40c9&height=200&section=header&text=Amir%20Baghban%20Zadeh&fontSize=35&fontColor=ffffff&animation=fadeIn" width="100%"/>
+# Amir Reza
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;DevOps+Enthusiast;IoT+%26+Embedded+Systems;Always+Building+Something" />
+**Full-stack developer** · [@l0ne0ne](https://github.com/l0ne0ne)
 
-</div>
+I build web apps with React and Next.js, write APIs with Hono, and use PostgreSQL with Prisma ORM. I enjoy the DevOps side of getting an app online and keeping it running.
 
-## About Me
+## My stack
 
-- Full-stack developer
-- Passionate about self-hosting and DevOps
-- Building IoT and embedded systems
-- Interested in system architecture and automation
+| Area | Tools |
+| :--- | :--- |
+| Web | React · Next.js |
+| APIs | Hono |
+| Database | PostgreSQL · Prisma ORM |
+| Infrastructure | Docker · Linux · Nginx |
+| Version control | Git · GitHub |
 
-## Tech Stack
+## What I’m exploring
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,nodejs,bun,postgres,prisma,tailwind,docker,linux,nginx,git,github,cpp,arduino&perline=8"/>
-
-</div>
-
-## GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true"/>
-
-</div>
-
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-dark&hide_border=true"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:6e40c9&height=100&section=footer" width="100%"/>
+- **Data science & machine learning** — learning Python and exploring how to use it to work with data and build models.
+- **DevOps** — interested in self-hosting, deployment, and automation.
+- **ESP32** — building apps and modules on the side.
